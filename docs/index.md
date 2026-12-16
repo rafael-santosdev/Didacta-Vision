@@ -5,4 +5,4 @@ o projeto Luz, Ciência e Ação do IFRN.
 
 ## Documentação
 
-- [Manual do Usuário](Manual%20do%20Usuário.pdf)
+- [Manual do Usuário](Manual%20do%20Usu%C3%A1rio.pdf)
